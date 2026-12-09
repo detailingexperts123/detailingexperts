@@ -1115,9 +1115,7 @@ Strongly Recommended. Thanks..."</p>
             }, { threshold: 0.1 });
 
             document.querySelectorAll('.stats-wrap').forEach(section => {
-                section.querySelectorAll('.counter').forEach(counter => {
-                    counter.innerText = '0';
-                });
+                section.querySelectorAll('.counter').forEach(counter => {                });
                 counterObserver.observe(section);
             });
 
