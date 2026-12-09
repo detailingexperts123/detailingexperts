@@ -45,6 +45,29 @@
       "inLanguage": "en-IN"
     },
     {
+      "@type": "AutomotiveBusiness",
+      "@id": "https://detailingexperts.net/godhra.html#localbusiness",
+      "name": "Detailing Experts Godhra",
+      "url": "https://detailingexperts.net/godhra.html",
+      "telephone": "+91 77788 3856",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "O/p RB Cars, Dahod Road",
+        "addressLocality": "Godhra",
+        "addressRegion": "Gujarat",
+        "postalCode": "389001",
+        "addressCountry": "IN"
+      },
+      "hasMap": "https://www.google.com/maps/search/?api=1&query=O%2Fp%20RB%20Cars%2C%20Dahod%20Road%2C%20Godhra%2C%20Gujarat%20389001",
+      "parentOrganization": {
+        "@id": "https://detailingexperts.net/#organization"
+      },
+      "areaServed": {
+        "@type": "City",
+        "name": "Godhra"
+      }
+    },
+    {
       "@type": "BreadcrumbList",
       "@id": "https://detailingexperts.net/godhra.html#breadcrumb",
       "itemListElement": [
@@ -975,10 +998,7 @@
             <div class="footer-col reveal" style="transition-delay: 0.3s;">
                 <h4 class="footer-title">Stay Protected</h4>
                 <p class="footer-about">Subscribe to our newsletter for the latest car care tips, exclusive offers, and product launches.</p>
-                <form class="newsletter-form">
-                    <input type="email" placeholder="Enter your email address" required>
-                    <button type="submit" class="btn-premium" style="width: 100%; padding: 12px;">Subscribe</button>
-                </form>
+                <p class="footer-about">For car-care tips, project updates and studio news, follow Detailing Experts on Instagram.</p><a href="https://www.instagram.com/detailingexpertsofficial" target="_blank" rel="noopener noreferrer" class="btn-premium" style="width:100%;padding:12px;">Follow on Instagram</a>
             </div>
         </div>
         
@@ -1044,12 +1064,7 @@
             revealElements.forEach(el => revealObserver.observe(el));
 
             // 4. FAQ Accordion
-            const newsletterForm = document.querySelector('.newsletter-form');
-            if (newsletterForm) {
-                newsletterForm.addEventListener('submit', (e) => e.preventDefault());
-            }
-
-            const faqItems = document.querySelectorAll('.faq-item');
+const faqItems = document.querySelectorAll('.faq-item');
             faqItems.forEach(item => {
                 const question = item.querySelector('.faq-question');
                 if(question) {
