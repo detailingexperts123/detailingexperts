@@ -192,10 +192,11 @@
 
         /* TRUSTED STATS */
         .stats-wrap { background: var(--bg-dark); padding: 40px 0; }
-        .stats-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 30px; text-align: center; }
-        .stat-box h3 { font-size: 3.5rem; color: #fff; margin: 0 0 5px 0; font-weight: 900; line-height: 1; }
+        .stats-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 30px; text-align: center; align-items: start; }
+        .stat-box { min-width: 0; display: flex; flex-direction: column; align-items: center; }
+        .stat-box h3 { width: 100%; height: 3.5rem; font-size: 3.5rem; color: #fff; margin: 0 0 5px 0; font-weight: 900; line-height: 3.5rem; white-space: nowrap; }
         .stat-box h3 span { color: var(--brand-red); }
-        .stat-box p { color: var(--text-light); text-transform: uppercase; font-size: 0.85rem; letter-spacing: 2px; font-weight: 600; margin: 0; }
+        .stat-box p { width: 100%; min-height: 2.4rem; display: flex; align-items: flex-start; justify-content: center; color: var(--text-light); text-transform: uppercase; font-size: 0.85rem; letter-spacing: 2px; font-weight: 600; line-height: 1.4; margin: 0; }
 
         /* FEATURED SERVICES */
         .section-title { font-size: 3.5rem; margin-bottom: 20px; color: var(--text-dark); text-transform: uppercase; line-height: 1.2; }
@@ -401,7 +402,13 @@
             .sticky-btn i { font-size: 1.4rem; }
         }
 
+        @media (max-width: 768px) {
+            .stats-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 18px; }
+        }
         @media (max-width: 480px) {
+            .stats-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px 12px; }
+            .stat-box h3 { font-size: 2.5rem; }
+            .stat-box p { font-size: 0.72rem; letter-spacing: 1.2px; }
             .hero-content h1 { font-size: 2.2rem; margin-bottom: 15px; }
             .hero-content p { font-size: 0.95rem; line-height: 1.5; margin-bottom: 25px; }
             .stats-grid { grid-template-columns: 1fr 1fr; gap: 20px; }
